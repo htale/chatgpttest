@@ -1,21 +1,62 @@
 # NAME: Claude
 # UPDATED: 2026-12-01
-# SOURCE: 原 htale/chatgpttest Claude.list + 自用 Loon 配置 + blackmatrix7/ios_rule_script (Claude.list) + 手动补充域名
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 13
-# TOTAL: 14
-# NOTE: intercom.io / intercomcdn.com / intercomassets.com / intercom-messenger.com 为第三方客服组件，其他接入 Intercom 的网站客服窗口也会走 Claude 分组；usefathom.com 为第三方统计服务，同理。
-DOMAIN,http-intake.logs.us5.datadoghq.com
+# SOURCE: 原 htale/chatgpttest Claude.list + 自用 Loon 配置 + blackmatrix7/ios_rule_script (Claude.list) + 手动整理的 Claude 相关域名
+# DOMAIN-SUFFIX: 38
+# IP-CIDR: 4
+# TOTAL: 42
+# NOTE: 以下为第三方共用服务，其他网站 / App 使用它们时也会走 Claude 分组：
+# NOTE: Intercom 客服、Datadog / Sentry / Statsig / Fathom 埋点、Stripe、Sift 风控、hCaptcha / Cloudflare 人机验证、Persona / Yoti 身份验证、Google FCM 推送令牌、Auth0。
+
+# Claude / Anthropic 自有域名
 DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,claudeusercontent.com
+
+# Anthropic 托管 / CDN
+DOMAIN-SUFFIX,anthropic-com.ghost.io
+DOMAIN-SUFFIX,anthropic.auth0.com
+DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+
+# 客服（Intercom）
 DOMAIN-SUFFIX,intercom-messenger.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+
+# 埋点 / 监控 / 支付 / 风控
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+DOMAIN-SUFFIX,us5.datadoghq.com
+DOMAIN-SUFFIX,us.sentry.io
+DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,usefathom.com
+DOMAIN-SUFFIX,r.stripe.com
+DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,fcmtoken.googleapis.com
+
+# 人机验证 / KYC 身份验证
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
+
+# IP 段
+IP-CIDR,34.8.0.0/16,no-resolve
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
