@@ -1,15 +1,21 @@
 # NAME: Claude
-# AUTHOR: ChatGPT (based on format)
-# REPO: https://loadergpt.com
-# UPDATED: 2025-09-11 10:30:00
+# UPDATED: 2026-12-01
+# SOURCE: 原 htale/chatgpttest Claude.list + 自用 Loon 配置 + blackmatrix7/ios_rule_script (Claude.list) + 手动补充域名
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 4
-# TOTAL: 7
-
-DOMAIN,cdn.usefathom.com
-DOMAIN-SUFFIX,claude.ai
+# DOMAIN-SUFFIX: 13
+# TOTAL: 14
+# NOTE: intercom.io / intercomcdn.com / intercomassets.com / intercom-messenger.com 为第三方客服组件，其他接入 Intercom 的网站客服窗口也会走 Claude 分组；usefathom.com 为第三方统计服务，同理。
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,usefathom.com
-DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,tvce.claude.ai
+DOMAIN-SUFFIX,intercom-messenger.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,usefathom.com
